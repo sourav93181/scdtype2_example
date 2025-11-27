@@ -1,0 +1,1 @@
+# scdtype2_example
